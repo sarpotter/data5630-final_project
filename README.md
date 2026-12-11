@@ -1,3 +1,5 @@
+Streamlit App Link: https://forecasting-magic.streamlit.app/
+
 (Same as the About page inside the app)
 
 # About Forecasting Magic
