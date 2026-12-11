@@ -1,0 +1,14 @@
+Libraries:
+  -Streamlit
+  -Pandas
+  -Numpy
+  -Statsmodels
+    -tsa
+      -holtwinters
+      -arima.model
+      -statespace.sarimax
+  -Scikit-learn
+    -metrics
+    -ensemble
+  -Plotly
+    -Graph objects
